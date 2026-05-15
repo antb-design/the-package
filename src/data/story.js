@@ -1,4 +1,4 @@
-export const VIDEO_BASE_URL = '/videos'; // Change to CDN URL when ready
+export const VIDEO_BASE_URL = 'https://the-package.b-cdn.net';
 
 export const STORY = {
   intro: {
